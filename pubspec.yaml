@@ -36,7 +36,7 @@ dependencies:
   shared_preferences: ^2.5.6
   url_launcher: ^6.3.3
   intl: ^0.20.3
-  flutter_local_notifications: ^23.2.0
+  flutter_local_notifications: ^22.0.0
   material_ui: ^1.14.0
 
 dev_dependencies:
